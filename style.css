@@ -1,0 +1,23 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+
+}
+
+header {
+  padding-top: 1rem;
+  text-align: justify;
+  box-sizing:border-box;
+}
+
+body  {
+  font-family: "Inter", sans-serif;
+  line-height: 160%;
+  text-align: justify;
+}
+
+
+footer {
+  text-align:center;
+}
